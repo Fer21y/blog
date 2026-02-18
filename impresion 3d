@@ -1,0 +1,334 @@
+<html lang="es"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Impresión 3D | Innovación Tecnológica</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&amp;display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+body{
+background:#0d1117;
+color:#e6edf3;
+scroll-behavior:smooth;
+overflow-x:hidden;
+line-height:1.6;
+}
+
+#progress{
+position:fixed;
+top:0;
+left:0;
+height:5px;
+background:#58a6ff;
+width:0%;
+z-index:2000;
+}
+
+nav{
+position:fixed;
+top:5px;
+width:100%;
+display:flex;
+justify-content:center;
+gap:30px;
+background:rgba(13,17,23,.9);
+padding:15px;
+backdrop-filter:blur(10px);
+z-index:1000;
+flex-wrap:wrap;
+}
+
+nav a{
+color:#e6edf3;
+text-decoration:none;
+transition:.3s;
+font-size:14px;
+}
+
+nav a:hover{color:#58a6ff;}
+
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+header h1{
+font-size:3.5rem;
+margin-bottom:20px;
+}
+
+header p{
+max-width:700px;
+}
+
+section{
+padding:120px 10%;
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+}
+
+section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+h2{
+color:#58a6ff;
+font-size:2.2rem;
+text-align:center;
+margin-bottom:30px;
+}
+
+.section-img{
+display:block;
+margin:30px auto;
+border-radius:15px;
+border:1px solid #30363d;
+max-width:100%;
+height:auto;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:#161b22;
+padding:25px;
+border-radius:15px;
+border:1px solid #30363d;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 30px rgba(88,166,255,.3);
+}
+
+.timeline{
+border-left:3px solid #58a6ff;
+padding-left:20px;
+margin-top:20px;
+}
+
+.timeline div{
+margin-bottom:20px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#161b22;
+margin-top:50px;
+}
+
+#topBtn{
+position:fixed;
+bottom:30px;
+right:30px;
+background:#58a6ff;
+color:white;
+border:none;
+padding:15px;
+border-radius:50%;
+cursor:pointer;
+display:none;
+}
+
+@media(max-width:768px){
+header h1{font-size:2.2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="progress" style="width: 64.2401%;"></div>
+
+<nav>
+<a href="#que">¿Qué es?</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#tecnologias">Tecnologías</a>
+<a href="#materiales">Materiales</a>
+<a href="#proceso">Proceso</a>
+<a href="#aplicaciones">Aplicaciones</a>
+<a href="#impacto">Impacto</a>
+<a href="#timeline">Historia</a>
+</nav>
+
+<header>
+<h1>Impresión 3D</h1>
+<p>Tecnología de fabricación aditiva que permite crear objetos físicos a partir de modelos digitales, capa por capa.</p>
+</header>
+
+<section id="que" class="show">
+<h2>¿Qué es la Impresión 3D?</h2>
+<img class="section-img" src="https://www.prusa3d.com/cdn-cgi/image/format=auto,quality=85/content/wysiwyg/fotky/C1/c1p/c1-indx.jpg">
+<p>
+La impresión 3D es un proceso de fabricación aditiva donde el material se deposita capa por capa hasta formar un objeto tridimensional.
+A diferencia de la fabricación tradicional, no se elimina material, sino que se añade únicamente el necesario.
+</p>
+<p>
+El proceso comienza con un modelo digital creado en software CAD. Posteriormente, el archivo se convierte en código G mediante un programa laminador (slicer),
+que divide el modelo en capas para que la impresora pueda fabricarlo correctamente.
+</p>
+</section>
+
+<section id="ventajas" class="show">
+<h2>Ventajas y Desventajas</h2>
+<img class="section-img" src="https://media.meer.com/attachments/d8675ff8b24991ffb99aad2583a0a3e7dad9de53/store/fill/1090/613/6132b1ed43e2944468254291c05fb4f12514a3d7e7af73c25bca13986576/Impresora-3D-junto-a-un-modelo-de-la-Torre-Eiffel.jpg">
+
+<div class="grid">
+<div class="card">
+<h3>Ventajas</h3>
+<ul>
+<li>Alta personalización</li>
+<li>Producción bajo demanda</li>
+<li>Prototipado rápido</li>
+<li>Reducción de residuos</li>
+<li>Menor costo en pequeñas series</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Desventajas</h3>
+<ul>
+<li>Tiempo de fabricación prolongado</li>
+<li>Limitaciones en tamaño</li>
+<li>Acabado superficial variable</li>
+<li>Requiere conocimientos técnicos</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="tecnologias" class="show">
+<h2>Tecnologías Principales</h2>
+<img class="section-img" src="https://cdn.goengineer.com/what_is_fdm-fused_deposition_modeling-3d-printing.jpg">
+
+<div class="grid">
+<div class="card">
+<h3>FDM</h3>
+<p>Modelado por deposición fundida. Utiliza filamento plástico calentado y es común en impresoras domésticas.</p>
+</div>
+
+<div class="card">
+<h3>SLA</h3>
+<p>Estereolitografía. Usa resina líquida solidificada mediante luz ultravioleta, logrando gran detalle.</p>
+</div>
+
+<div class="card">
+<h3>SLS</h3>
+<p>Sinterizado selectivo por láser. Fusiona polvo plástico o metálico para piezas resistentes.</p>
+</div>
+</div>
+</section>
+
+<section id="materiales" class="show">
+<h2>Materiales Utilizados</h2>
+<img class="section-img" src="https://www.twi-global.com/image-library/hero/abs-pla-filament-istock-1032726224.jpg">
+
+<div class="grid">
+<div class="card"><h3>PLA</h3><p>Biodegradable y fácil de usar.</p></div>
+<div class="card"><h3>ABS</h3><p>Resistente y duradero.</p></div>
+<div class="card"><h3>PETG</h3><p>Resistente a impactos y humedad.</p></div>
+<div class="card"><h3>TPU</h3><p>Flexible, similar al caucho.</p></div>
+<div class="card"><h3>Nylon</h3><p>Alta resistencia mecánica y térmica.</p></div>
+</div>
+</section>
+
+<section id="proceso" class="show">
+<h2>Proceso de Impresión 3D</h2>
+
+<div class="timeline">
+<div><strong>1. Diseño:</strong> Creación del modelo en software CAD.</div>
+<div><strong>2. Laminado:</strong> Conversión a código G.</div>
+<div><strong>3. Configuración:</strong> Ajuste de temperatura y velocidad.</div>
+<div><strong>4. Impresión:</strong> Fabricación capa por capa.</div>
+<div><strong>5. Postprocesado:</strong> Limpieza y acabado final.</div>
+</div>
+</section>
+
+<section id="aplicaciones" class="show">
+<h2>Aplicaciones</h2>
+<img class="section-img" src="https://cdn.t21.pe/wp-content/uploads/2021/05/impresion-3d-scaled.jpg">
+
+<div class="grid">
+<div class="card"><h3>Medicina</h3><p>Prótesis, implantes y modelos anatómicos.</p></div>
+<div class="card"><h3>Industria</h3><p>Prototipos rápidos y piezas funcionales.</p></div>
+<div class="card"><h3>Arquitectura</h3><p>Maquetas detalladas.</p></div>
+<div class="card"><h3>Educación</h3><p>Aprendizaje práctico en ingeniería y diseño.</p></div>
+</div>
+</section>
+
+<section id="impacto" class="show">
+<h2>Impacto Ambiental</h2>
+<img class="section-img" src="https://www.mdpi.com/polymers/polymers-14-05385/article_deploy/html/images/polymers-14-05385-g001.png">
+
+<p>
+La impresión 3D puede reducir desperdicios al usar solo el material necesario. Además,
+permite fabricar piezas localmente, reduciendo transporte y emisiones.
+</p>
+<p>
+El uso de materiales biodegradables como el PLA contribuye a disminuir el impacto ambiental,
+aunque es importante promover el reciclaje adecuado de plásticos.
+</p>
+</section>
+
+<section id="timeline" class="show">
+<h2>Historia</h2>
+<img class="section-img" src="https://tr3sdland.com/wp-content/uploads/2012/10/RepRap_Mendel.png">
+
+<div class="timeline">
+<div><strong>1983:</strong> Desarrollo de la estereolitografía.</div>
+<div><strong>1986:</strong> Primera patente comercial.</div>
+<div><strong>2005:</strong> Nace el proyecto RepRap.</div>
+<div><strong>2015:</strong> Expansión en medicina e industria.</div>
+<div><strong>Actualidad:</strong> Uso global creciente.</div>
+</div>
+</section>
+
+<footer>
+<p>Proyecto informativo sobre Impresión 3D</p>
+</footer>
+
+<button id="topBtn" onclick="topFunction()" style="display: block;">↑</button>
+
+<script>
+const sections=document.querySelectorAll("section");
+
+window.addEventListener("scroll",()=>{
+sections.forEach(sec=>{
+if(sec.getBoundingClientRect().top<window.innerHeight-100){
+sec.classList.add("show");
+}
+});
+
+let winScroll=document.documentElement.scrollTop;
+let height=document.documentElement.scrollHeight-document.documentElement.clientHeight;
+document.getElementById("progress").style.width=(winScroll/height)*100+"%";
+
+document.getElementById("topBtn").style.display =
+document.documentElement.scrollTop>300?"block":"none";
+});
+
+function topFunction(){
+document.documentElement.scrollTop=0;
+}
+</script>
+
+
+</body></html>
